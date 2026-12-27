@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abu Sayed Muhammed Hanif | Portfolio</title>
+  <meta name="description" content="Abu Sayed Muhammed Hanif — Machine Learning Engineer & Full-Stack Developer from Chittagong, Bangladesh. Explore projects, skills and certificates." />
+  <meta name="theme-color" content="#f7f6f0" />
+
+  <!-- ===== Favicons ===== -->
+  <link rel="icon" type="image/svg+xml" href="media/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="media/favicon-16.png" />
+  <link rel="shortcut icon" href="media/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="media/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- Google Fonts & Font Awesome (CDN) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ======== AMBIENT 3D BACKGROUND ======== -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-blob bg-blob--one"></div>
+    <div class="bg-blob bg-blob--two"></div>
+    <div class="bg-blob bg-blob--three"></div>
+    <div class="bg-grid"></div>
+    <canvas id="bgCanvas"></canvas>
+  </div>
+
+  <!-- ======== HEADER / NAV ======== -->
+  <header id="header">
+    <div class="container nav">
+      <div class="logo">A<span>.</span>S<span>.</span>M<span>.</span> Hanif</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======== HERO ======== -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge"><i class="fas fa-graduation-cap"></i> CSE Undergraduate</div>
+        <h1>Abu Sayed <br /><span>Muhammed Hanif</span></h1>
+        <p class="tagline">Machine Learning Engineer &amp; Full‑Stack Developer</p>
+        <p>
+          Premier University, Chittagong · graduating 2027 ·<br />
+          Passionate about AI, IoT, and building impactful solutions.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary" id="downloadCVBtn"><i class="fas fa-file-pdf"></i> Download CV</a>
+          <a href="#projects" class="btn btn-outline">See My Work</a>
+        </div>
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/abu-sayed-muhammed-hanif-15b689374" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/asm-hanif" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.facebook.com/share/1PXs2dwTh2/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://x.com/asmhanif83" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.instagram.com/a_s_m_hani_f" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="mailto:abusayed1952hanif@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <!-- 3D portrait stage (three.js). Falls back to a CSS-3D image if WebGL is unavailable. -->
+      <div class="hero-image">
+        <div class="hero-stage" id="heroStage">
+          <div class="stage-glow" aria-hidden="true"></div>
+          <canvas id="heroCanvas" aria-label="3D portrait of Abu Sayed Muhammed Hanif" role="img"></canvas>
+          <img class="hero-fallback" id="heroFallback" src="media/profile.webp" alt="Portrait of Abu Sayed Muhammed Hanif" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== ABOUT ======== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-subtitle">Education, languages &amp; personal traits</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card" data-tilt>
+          <h3><i class="fas fa-university"></i> Education</h3>
+          <ul>
+            <li><strong>B.Sc. in CSE</strong> – Premier University, Chittagong (2023–2027) <br /> <span>CGPA: 3.44 / 4.00</span></li>
+            <li><strong>HSC</strong> – GPA 4.92 / 5.00</li>
+            <li><strong>SSC</strong> – GPA 5.00 / 5.00</li>
+          </ul>
+        </div>
+        <div class="about-card" data-tilt>
+          <h3><i class="fas fa-language"></i> Languages</h3>
+          <ul>
+            <li><strong>Bengali</strong> – Native (speak &amp; write)</li>
+            <li><strong>English</strong> – Fluent (speak &amp; write)</li>
+            <li><strong>Hindi</strong> – Understand &amp; speak (cannot write)</li>
+          </ul>
+        </div>
+        <div class="about-card" data-tilt>
+          <h3><i class="fas fa-user-check"></i> Personal</h3>
+          <ul>
+            <li>✔ Strong communication &amp; presentation skills</li>
+            <li>✔ Courage to take risks &amp; learn fast</li>
+            <li>✔ Team player &amp; self‑motivated</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== SKILLS ======== -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <p class="section-subtitle">Tools &amp; technologies I work with</p>
+      </div>
+      <div class="skills-grid">
+        <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+        <span class="skill-tag"><i class="fas fa-code"></i> C</span>
+        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+        <span class="skill-tag"><i class="fab fa-node"></i> Node.js</span>
+        <span class="skill-tag"><i class="fas fa-server"></i> Express.js</span>
+        <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
+        <span class="skill-tag"><i class="fas fa-code"></i> ASP.NET C#</span>
+        <span class="skill-tag"><i class="fas fa-cloud"></i> AWS (ML)</span>
+        <span class="skill-tag"><i class="fas fa-brain"></i> Machine Learning</span>
+        <span class="skill-tag"><i class="fas fa-code-branch"></i> Git / GitHub</span>
+        <span class="skill-tag"><i class="fas fa-cubes"></i> VS Code / Visual Studio</span>
+        <span class="skill-tag"><i class="fas fa-microchip"></i> ESP32 / IoT</span>
+        <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Kotlin (Android)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== PROJECTS (dynamic gallery) ======== -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">Project <span>Gallery</span></h2>
+        <p class="section-subtitle">Some of the work I’ve built</p>
+      </div>
+      <div class="gallery-grid" id="projectsGrid">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CERTIFICATES (dynamic gallery) ======== -->
+  <section id="certificates" class="certificates">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">Certificates &amp; <span>Awards</span></h2>
+        <p class="section-subtitle">Training from AWS and Google Cloud</p>
+      </div>
+      <div class="gallery-grid" id="certificatesGrid">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CONTACT ======== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">Let’s <span>Connect</span></h2>
+        <p class="section-subtitle">Reach out for collaboration or just to say hello</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:abusayed1952hanif@gmail.com">abusayed1952hanif@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <i class="fab fa-linkedin"></i>
+          <a href="https://www.linkedin.com/in/abu-sayed-muhammed-hanif-15b689374" target="_blank">LinkedIn</a>
+        </div>
+        <div class="contact-item">
+          <i class="fab fa-github"></i>
+          <a href="https://github.com/asm-hanif" target="_blank">github.com/asm-hanif</a>
+        </div>
+      </div>
+
+      <!-- Location map -->
+      <div class="map-card" data-tilt data-tilt-max="4">
+        <div class="map-meta">
+          <div class="map-pin"><i class="fas fa-location-dot"></i></div>
+          <div class="map-text">
+            <strong>Chawkbazar</strong>
+            <span>Chittagong (Chattogram), Bangladesh</span>
+          </div>
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Chawkbazar%2C+Chittagong%2C+Bangladesh" target="_blank" rel="noopener">
+            <i class="fas fa-diamond-turn-right"></i> Open in Maps
+          </a>
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Map of Chawkbazar, Chittagong, Bangladesh"
+            src="https://www.google.com/maps?q=Chawkbazar,+Chittagong,+Bangladesh&amp;hl=en&amp;z=15&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+          <div class="map-tint" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== MINI GAME ======== -->
+  <section id="play" class="play">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">Bored? <span>Take a Break</span></h2>
+        <p class="section-subtitle">You know the offline dino game? Here's my spin on it — dodge, jump, survive.</p>
+      </div>
+
+      <div class="game-wrap">
+        <div class="game-hud">
+          <div class="game-score">
+            <span class="game-score-label">SCORE</span>
+            <span id="gameScore">0</span>
+          </div>
+          <div class="game-score game-score--best">
+            <span class="game-score-label">BEST</span>
+            <span id="gameBest">0</span>
+          </div>
+          <button class="btn btn-outline btn-sm" id="gameSoundBtn" type="button" aria-pressed="false">
+            <i class="fas fa-volume-mute"></i> <span id="gameSoundLabel">Sound Off</span>
+          </button>
+        </div>
+
+        <div class="game-stage" id="gameStage">
+          <canvas id="gameCanvas"></canvas>
+
+          <div class="game-overlay" id="gameOverlay">
+            <div class="game-overlay-icon"><i class="fas fa-cat"></i></div>
+            <h3 id="gameOverlayTitle">Orange Cat Runner</h3>
+            <p id="gameOverlaySubtitle">Press <kbd>Space</kbd> / tap the stage to run. Jump with <kbd>Space</kbd> or <kbd>↑</kbd>, duck with <kbd>↓</kbd>.</p>
+            <button class="btn btn-primary" id="gameStartBtn" type="button">
+              <i class="fas fa-play"></i> Start Game
+            </button>
+          </div>
+        </div>
+
+        <p class="game-hint"><i class="fas fa-mobile-alt"></i> On mobile: tap upper stage to jump, lower stage to duck.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Abu Sayed Muhammed Hanif – Built with <i class="fas fa-heart"></i> and <i class="fas fa-code"></i></p>
+    </div>
+  </footer>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="hero-assets.js"></script>
+  <script src="hero3d.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
